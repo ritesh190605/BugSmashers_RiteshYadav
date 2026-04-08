@@ -22,6 +22,7 @@ businesses and individuals.
 | [Nootan Tiwari | [Role – e.g., Frontend Developer] |
 | [Riya Singh] | [Role – Backend Developer] |
 | [Radhika Bhadauria] | [Role – UI/UX Designer] |
+| [Ritesh Yadav] | [Role – Backend & Database] |
 
 # Project Description
 
