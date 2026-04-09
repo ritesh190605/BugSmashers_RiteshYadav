@@ -19,10 +19,10 @@ businesses and individuals.
 # Team Members & Roles
 | Name | Role |
 | :--- | :--- |
-| [Nootan Tiwari | [Role – e.g., Frontend Developer] |
-| [Riya Singh] | [Role – Backend Developer] |
-| [Radhika Bhadauria] | [Role – UI/UX Designer] |
-| [Ritesh Yadav] | [Role – Backend & Database] |
+| [Nootan Tiwari | Database Management |
+| [Riya Singh] | Deployement |
+| [Radhika Bhadauria] | Git Contributor |
+| [Ritesh Yadav] | Frontend + Backend Integrations |
 
 # Project Description
 
